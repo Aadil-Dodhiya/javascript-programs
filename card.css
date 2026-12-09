@@ -1,0 +1,103 @@
+.maincontainer{
+    display: flex;
+    gap: 25px;
+}
+.container{
+    height: 90px;
+    width: 275px;
+    background-color : #c1121f;
+    border: 2px solid black;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border: none;
+    position: relative;
+}
+.box2{
+    height: 270px;
+    width: 275px;
+    background-color: rgb(226, 219, 219);
+    border: 2px solid black;
+    border-end-start-radius: 8px;
+    border-end-end-radius: 8px;
+    border: none;
+}
+.img1{
+    height: 120px;
+    width: 120px;
+    position: absolute;
+    top: 23px;
+    left: 70px;
+    border: none;
+    border-radius: 60%;
+}
+.namecont{
+    position: relative;
+}
+.name{
+    position: absolute;
+    top: 41px;
+    left: 57px;
+}
+.fontcaption{
+    position: absolute;
+    top: 75px;
+    left: 70px;
+    font-size: small;
+    color: rgb(116, 105, 105);
+}
+.followers{
+    margin: 0;
+    position: absolute;
+    top: 127px;
+    left: 30px;
+    font-family:'Times New Roman', Times, serif;
+    
+}
+.capfollowers{
+    margin: 0;
+    position: absolute;
+    font-size:larger;
+    top: 155px;
+    left: 27px;
+    color: #c1121f;
+}
+.following{
+    margin: 0;
+    position: absolute;
+    top: 128px;
+    left: 190px;
+}
+.capfollowing{
+    margin: 0;
+    position: absolute;
+    font-size: larger;
+    top: 155px;
+    left:  165px;
+    color: #c1121f;
+}
+.btnfll{
+    position: absolute;
+    top: 200px;
+    left: 21px;
+    padding: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border: 2px solid #c1121f;
+    border-radius: 15px;
+}
+.btnmsg{
+    position: absolute;
+    top: 200px;
+    left: 155px;
+    padding: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border: 2px solid #c1121f;
+    border-radius: 15px;
+}
+.btnfll:hover{
+    background-color: #c1121f;
+}
+.btnmsg:hover{
+    background-color: #c1121f;
+}

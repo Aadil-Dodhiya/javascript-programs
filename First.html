@@ -1,0 +1,144 @@
+<html>
+    <head>
+        <title id="title1">
+            Hello wolrd
+        </title>
+        <style>
+            h1{
+                background-color: bisque;
+            }
+        </style>
+        <body>
+            <h1 class="first">Form</h1>
+            <div class="container">
+                <div class="con2">
+                    <form class="form">
+
+                        <div class="input-group">
+                        <label id="lbemail">Email </label>
+                        <input type="email" id="email" name="Email" placeholder="Enter your Email"><br><tr></tr>
+                        </div>
+
+                        <div class="input-group">
+                        <label id="lbpassword" >Password </label>
+                        <input type="password" id="password" placeholder="Enter your password" maxlength="12" minlength="8"><br>
+                        </div>
+
+                        <div class="input-group">
+                        <label id="lbaddress" >Address</label>
+                        <input type="text" id="address" placeholder="Address"><br>
+                        </div>
+
+                        <div class="input-group">
+                        <label id="lbgender">Select Gender </label>
+
+                        <select name="Gender" class="gender">
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <optgroup label="LGBTQ">
+                                <option value="gay">Gay</option>
+                                <option value="lesbian">Lesbian</option>
+                            </optgroup>
+                        </select><br>
+                        </div>
+
+                        <div class="input-group">
+                        <label id="lbgender">Select Profession </label>
+
+                        <input type="radio" class="radio" value="Student">
+                        <label for="radio">Student</label>
+
+                        <input type="radio" class="radio" value="Job">
+                        <label for="radio">Job</label>
+
+                        </div>
+
+                        <div class="input-group">
+                            <input type="datetime-local">
+                            <input type="time">
+                            <input type="range" min="1" max="10" >
+                            <input type="week">
+                        </div>
+
+                        <div id="mss" class="input-group">
+                        <label id="lbmessege">Messege</label>
+                        <input type="text" id="Messege" placeholder="Messege"><br><br>
+                        </div>
+
+                        <div class="button">
+                        <button type="submit"class="res">Reset</button>
+                        <button type="reset" class="sub">Submit</button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+
+            <div>
+                <ul>
+                    <li>Fruit
+                        <dl>
+                            <dt>
+                                <ul>
+                                    <li>banana</li>
+                                    <li>Apple
+                                        <ol type="a">
+                                            <li>Red</li>
+                                            <li>Green</li>
+                                        </ol>
+                                    </li>
+                                    <li>Pears</li>
+                                </ul>
+                            </dt>
+                        </dl>
+                    </li>
+                    <li>Vegetables</li>
+                    <li>Meat</li>
+                </ul>
+            </div>
+
+            <table border="1" cellspacing="5" cellpadding="10">
+                <tr bgcolor="skyblue" >
+                    <th>Roll No</th>
+                    <th>Name</th>
+                    <th>Contact</th>
+                    <th>Image</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Devanshi</td>
+                    <td>7474747474</td>
+                    <td width="100px" rowspan="5" style="text-align: center;">Img</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Akash</td>
+                    <td>7878787878</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Arav</td>
+                    <td>9999999999</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Mittu</td>
+                    <td>989898998</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Jenika</td>
+                    <td>89998989898</td>
+                </tr>
+                <tr>
+                    <td  colspan="5" style="text-align: center;">Student Data</td>
+                </tr>
+            </table>
+
+            <h2>Ifrrame</h2>
+            <iframe src="https://youtube.com" height="200" width="300"></iframe>
+        </body>
+        <link rel="stylesheet" href="First.css">
+    </head>
+</html>

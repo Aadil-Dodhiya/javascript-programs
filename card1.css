@@ -1,0 +1,49 @@
+.cont4{
+    height: 360px;
+    width: 275px;
+    background-color:rgb(209, 196, 196);
+    border-radius: 12px;
+    position: relative;
+}
+.imgfood{
+    height: 155px;
+    width: 263px;
+    border-radius: 10px;
+    position: absolute;
+    top: 5px;
+    left: 6px;
+}
+.cakename{
+    position: absolute;
+    top: 145px;
+    left: 10px;
+}
+.capcake{
+    position: absolute;
+    top: 180px;
+    left: 10px;
+}
+.detail{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 40px;
+    font-size: medium;
+    position: absolute;
+    top: 240px;
+    margin-left: 10px;
+}
+.cook{
+    position: absolute;
+    top: 310px;
+    left:14px;
+    padding-left: 70px;
+    padding-right: 70px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(85, 72, 72);
+    font-size:large;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
